@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support – PetMeds</title>
+  <style>
+    :root {
+      --coral: #FF6B6B;
+      --mint: #4ECDC4;
+      --bg: #FAFAFA;
+      --text: #2D3436;
+      --muted: #636E72;
+      --border: #E0E0E0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    header { background: linear-gradient(135deg, var(--coral) 0%, #FF8E53 100%); color: #fff; padding: 48px 24px 40px; text-align: center; }
+    header .icon { font-size: 48px; margin-bottom: 12px; }
+    header h1 { font-size: 28px; font-weight: 700; margin-bottom: 6px; }
+    header p { font-size: 14px; opacity: 0.88; }
+    nav { background: #fff; border-bottom: 1px solid var(--border); padding: 12px 24px; display: flex; gap: 20px; flex-wrap: wrap; }
+    nav a { color: var(--coral); text-decoration: none; font-size: 14px; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+    main { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+    .contact-card { background: linear-gradient(135deg, var(--coral) 0%, #FF8E53 100%); color: #fff; border-radius: 16px; padding: 32px; text-align: center; margin-bottom: 48px; }
+    .contact-card h2 { font-size: 22px; margin-bottom: 8px; }
+    .contact-card p { opacity: 0.9; margin-bottom: 20px; font-size: 15px; }
+    .contact-card a { display: inline-block; background: #fff; color: var(--coral); font-weight: 700; padding: 12px 28px; border-radius: 30px; text-decoration: none; font-size: 15px; transition: opacity 0.2s; }
+    .contact-card a:hover { opacity: 0.9; }
+    h2.section { font-size: 22px; font-weight: 700; color: var(--text); margin: 0 0 24px; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 12px; margin-bottom: 12px; overflow: hidden; }
+    .faq-q { padding: 18px 20px; font-weight: 600; font-size: 15px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+    .faq-q:hover { background: #FFF5F5; }
+    .faq-q .arrow { color: var(--coral); font-size: 18px; transition: transform 0.2s; }
+    .faq-a { padding: 0 20px 18px; font-size: 15px; color: var(--muted); display: none; }
+    .faq-item.open .faq-a { display: block; }
+    .faq-item.open .arrow { transform: rotate(180deg); }
+    .tips { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 32px; }
+    .tip-card { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+    .tip-card .tip-icon { font-size: 28px; margin-bottom: 10px; }
+    .tip-card h3 { font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+    .tip-card p { font-size: 14px; color: var(--muted); margin: 0; }
+    footer { background: var(--text); color: #aaa; text-align: center; padding: 24px; font-size: 13px; }
+    footer a { color: var(--coral); text-decoration: none; }
+    @media (max-width: 480px) { header h1 { font-size: 22px; } main { padding: 24px 16px 60px; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="icon">🐾</div>
+  <h1>Support Center</h1>
+  <p>PetMeds: Pet Medication Tracker &nbsp;·&nbsp; EZ Solutions Limited</p>
+</header>
+<nav>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Use</a>
+  <a href="support.html">Contact Support</a>
+</nav>
+<main>
+
+  <div class="contact-card">
+    <h2>Need Help?</h2>
+    <p>Our support team is ready to assist you with any questions about PetMeds. We typically respond within 24–48 hours.</p>
+    <a href="mailto:support@ezsolutions.com">✉️ &nbsp;Email Support</a>
+  </div>
+
+  <h2 class="section">Frequently Asked Questions</h2>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">How do I add a new pet? <span class="arrow">▼</span></div>
+    <div class="faq-a">Tap the <strong>+</strong> button on the Home screen or the Pets tab. Fill in your pet's name, species, breed, and birthday. You can also add a photo by tapping the camera icon. Tap <strong>Save</strong> when done.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">How do I set up a medication reminder? <span class="arrow">▼</span></div>
+    <div class="faq-a">Open your pet's profile, tap <strong>Add Medication</strong>, and fill in the medication name, dosage, and frequency. Set one or more reminder times and tap <strong>Save</strong>. Make sure you've allowed PetMeds to send notifications in iOS Settings → Notifications → PetMeds.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">How do I restore my Pro purchase on a new device? <span class="arrow">▼</span></div>
+    <div class="faq-a">Go to <strong>Settings</strong> (gear icon) in PetMeds, then tap <strong>Restore Purchases</strong>. Make sure you are signed in with the same Apple ID used for the original purchase. Your Pro features will be restored at no additional charge.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">How does iCloud Sync work? <span class="arrow">▼</span></div>
+    <div class="faq-a">iCloud Sync is a PetMeds Pro feature. Once you've purchased Pro, enable iCloud Sync in Settings → iCloud Sync. Your data will automatically sync across all your Apple devices signed in to the same Apple ID. Your data is stored in your private iCloud account — we cannot access it.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">How do I export a PDF health report? <span class="arrow">▼</span></div>
+    <div class="faq-a">PDF export is a PetMeds Pro feature. Open your pet's profile, tap the <strong>Share</strong> icon in the top right, and select <strong>Export PDF Report</strong>. The report includes your pet's medication history and health log entries, formatted for sharing with your veterinarian.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">I'm not receiving medication reminders. What should I do? <span class="arrow">▼</span></div>
+    <div class="faq-a">
+      Please check the following:
+      <br><br>
+      1. Go to <strong>iOS Settings → Notifications → PetMeds</strong> and ensure notifications are allowed.<br>
+      2. Make sure your device is not in Do Not Disturb or Focus mode that blocks notifications.<br>
+      3. In PetMeds Settings, check that notifications are enabled.<br>
+      4. Try deleting and re-adding the medication reminder.<br><br>
+      If the issue persists, please contact us at <a href="mailto:support@ezsolutions.com">support@ezsolutions.com</a>.
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">How do I request a refund? <span class="arrow">▼</span></div>
+    <div class="faq-a">All purchases are processed by Apple. To request a refund, visit <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a>, sign in with your Apple ID, find the PetMeds Pro purchase, and follow the refund request process. Refunds are subject to Apple's refund policy.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">Is my pet data backed up? <span class="arrow">▼</span></div>
+    <div class="faq-a">Your data is stored locally on your device and is included in your standard iOS backup (via iCloud Backup or iTunes/Finder). If you have PetMeds Pro and iCloud Sync enabled, your data is also synced to your private iCloud account. We recommend keeping iCloud Backup enabled to protect your data.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">How many pets can I add in the free version? <span class="arrow">▼</span></div>
+    <div class="faq-a">The free version of PetMeds supports up to <strong>2 pets</strong> and <strong>3 medications per pet</strong>. Upgrade to PetMeds Pro for unlimited pets and medications.</div>
+  </div>
+
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggle(this)">Does PetMeds provide veterinary advice? <span class="arrow">▼</span></div>
+    <div class="faq-a">No. PetMeds is a personal organization and reminder tool only. It is not a medical device or veterinary service. Always consult a licensed veterinarian for advice about your pet's health and medications. See our <a href="terms.html">Terms of Use</a> for the full medical disclaimer.</div>
+  </div>
+
+  <div class="tips">
+    <div class="tip-card">
+      <div class="tip-icon">💊</div>
+      <h3>Track Medications</h3>
+      <p>Log each dose as given or skipped to build an accurate history for your vet.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">📊</div>
+      <h3>Monitor Trends</h3>
+      <p>Use the Health Log to track weight and symptoms over time.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">📄</div>
+      <h3>Share with Vet</h3>
+      <p>Export a PDF report before vet appointments for easy reference.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-icon">☁️</div>
+      <h3>Sync Everywhere</h3>
+      <p>Enable iCloud Sync (Pro) to access your data on all your Apple devices.</p>
+    </div>
+  </div>
+
+</main>
+<footer>
+  <p>&copy; 2026 EZ Solutions Limited &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms of Use</a> &nbsp;·&nbsp; <a href="support.html">Support</a></p>
+</footer>
+<script>
+  function toggle(el) {
+    const item = el.parentElement;
+    item.classList.toggle('open');
+  }
+</script>
+</body>
+</html>
